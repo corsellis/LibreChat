@@ -1,0 +1,11 @@
+==================================================
+MANUAL STEP REQUIRED: Edit api/server/index.js
+==================================================
+
+Add these lines after other route imports (around line 30-40):
+const presentationRoutes = require('./routes/presentations');
+
+Add this line after other route registrations (around line 150-200):
+app.use('/api/presentations', presentationRoutes);
+
+==================================================
